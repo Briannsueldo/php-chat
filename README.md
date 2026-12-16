@@ -1,6 +1,3 @@
-Seminario de PHP, React, y API Rest
-===================================
-
 ## Configuración inicial
 
 1. Crear archivo `.env` a partir de `.env.dist`
